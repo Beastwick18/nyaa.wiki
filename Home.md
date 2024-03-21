@@ -3,7 +3,7 @@
 
 # Download Clients
 - [qBittorrent](https://github.com/Beastwick18/nyaa/wiki/qBittorrent)
-- [Transmission]()
+- [Transmission](https://github.com/Beastwick18/nyaa/wiki/Transmission)
 - [rqbit]()
 - [Download to folder]()
 - [Open with default app]()
