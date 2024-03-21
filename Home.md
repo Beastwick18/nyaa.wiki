@@ -6,4 +6,4 @@
 - [Transmission](https://github.com/Beastwick18/nyaa/wiki/Transmission)
 - [rqbit](https://github.com/Beastwick18/nyaa/wiki/rqbit)
 - [Download to folder](https://github.com/Beastwick18/nyaa/wiki/Download-to-folder)
-- [Open with default app]()
+- [Open with default app](https://github.com/Beastwick18/nyaa/wiki/Open-with-default-app)
