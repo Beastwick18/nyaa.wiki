@@ -1,5 +1,5 @@
 # Navigation
-- [Keybinds]()
+- [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Download Clients
 - [Download to folder]()
