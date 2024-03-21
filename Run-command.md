@@ -16,7 +16,7 @@ If you've selected "command" as your default download client, you will find this
 The default configuration for Linux is:
 
 ```toml
-# Your config in ~/.config/nyaa/config.toml or %appdata%\nyaa\config\config.toml
+# Your config in ~/.config/nyaa/config.toml
 # ...
 default_client = "command"
 # ...
@@ -29,7 +29,7 @@ shell_cmd = "sh -c" # required
 and on Windows is:
 
 ```toml
-# Your config in ~/.config/nyaa/config.toml or %appdata%\nyaa\config\config.toml
+# Your config in %appdata%\nyaa\config\config.toml
 # ...
 default_client = "command"
 # ...
