@@ -2,7 +2,7 @@
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Configuration
-- [Enable/Disable Columns]() [⚠️ Only on up-to-date main branch]
+- [Enable/Disable Columns](https://github.com/Beastwick18/nyaa/wiki/Enable-Disable-Columns) [⚠️Only on up-to-date main branch]
 
 # Download Clients
 - [qBittorrent](https://github.com/Beastwick18/nyaa/wiki/qBittorrent)
