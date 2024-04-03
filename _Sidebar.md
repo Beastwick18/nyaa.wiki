@@ -1,7 +1,10 @@
+- [Home](https://github.com/Beastwick18/nyaa/wiki)
+
 # Navigation
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Configuration
+- [Category Values](https://github.com/Beastwick18/nyaa/wiki/Category-Values)
 - [Enable/Disable Columns](https://github.com/Beastwick18/nyaa/wiki/Enable-Disable-Columns) [⚠️Only on up-to-date main branch]
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes) [⚠️Only on up-to-date main branch]
 
