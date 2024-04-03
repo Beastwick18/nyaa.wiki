@@ -1,4 +1,4 @@
-# Transmission Configuration
+# Configuration
 For nyaa to be able to send requests to Transmission, remote control must be enabled. Depending on which version of Transmission you have installed, the process may be different.
 
 ## Enabling Remote Control
