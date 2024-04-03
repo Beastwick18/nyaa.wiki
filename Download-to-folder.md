@@ -1,4 +1,4 @@
-# Download to Folder Configuration
+# Configuration
 This "client" only downloads the torrent file to a specified directory.
 
 ## Default config
