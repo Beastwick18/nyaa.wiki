@@ -1,4 +1,3 @@
-# Category Values
 Possible values for selecting the default category from the config are defined below.
   - e.g. `default_category = 'AnimeEnglishTranslated'`
 
