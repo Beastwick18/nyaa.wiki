@@ -1,4 +1,3 @@
-# Keybinds
 Defined below are the keybinds for all modes.
 
 ## Normal
