@@ -1,4 +1,3 @@
-
 > [!WARNING]
 > User-defined themes are only available on the up-to-date main branch
 
