@@ -1,4 +1,4 @@
-# rqbit Configuration
+# Configuration
 For nyaa to be able to send requests to rqbit, it must be running. You can either start it from the command line with:
 ```sh
 rqbit server start /path/to/Downloads
