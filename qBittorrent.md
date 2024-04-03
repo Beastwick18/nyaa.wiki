@@ -1,4 +1,4 @@
-# qBittorrent Configuration
+# Configuration
 qBittorrent can connect to nyaa via its [WebUI-API](https://github.com/qbittorrent/qBittorrent/wiki/WebUI-API-(qBittorrent-4.1)).
 Currently, only the ability to add torrents is implemented. This is also only intended to work on qBittorrent version >=4.1.
 
