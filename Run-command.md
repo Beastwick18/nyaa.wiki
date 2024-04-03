@@ -1,4 +1,4 @@
-# Run Command Configuration
+# Configuration
 This "client" only runs a command with substitutions on pressing Enter. The valid substitutions are:
 - `{torrent}` - The link to the torrent file hosted on nyaa.si
 - `{magnet}` - The magnet link associated with the torrent
