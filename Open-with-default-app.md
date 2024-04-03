@@ -1,4 +1,4 @@
-# Open with Default App Configuration
+# Configuration
 This "client" only opens the selected items magnet link using your default application.
 
 ## Default config
