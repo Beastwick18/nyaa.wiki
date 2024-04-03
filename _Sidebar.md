@@ -1,4 +1,4 @@
-- [Home](https://github.com/Beastwick18/nyaa/wiki)
+[Home](https://github.com/Beastwick18/nyaa/wiki)
 
 # Navigation
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
