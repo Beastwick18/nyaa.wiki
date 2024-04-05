@@ -80,21 +80,21 @@ There are 6 possible border types
 ╰───────╯
 ```
 
-- `Double`
+- `Double`:
 ```
 ╔═══════╗
 ║       ║
 ╚═══════╝
 ```
 
-- `Thick`
+- `Thick`:
 ```
 ┏━━━━━━━┓
 ┃       ┃
 ┗━━━━━━━┛
 ```
 
-- `QuadrantInside`
+- `QuadrantInside`:
 ```
 ▗▄▄▄▄▄▄▄▖
 ▐       ▌
@@ -102,7 +102,7 @@ There are 6 possible border types
 ▝▀▀▀▀▀▀▀▘
 ```
 
-- `QuadrantOutside`
+- `QuadrantOutside`:
 ```
 ▛▀▀▀▀▀▀▀▜
 ▌       ▐
