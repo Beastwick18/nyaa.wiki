@@ -4,10 +4,15 @@
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Configuration
-- [Category Values](https://github.com/Beastwick18/nyaa/wiki/Category-Values)
+- [General Configuration](https://github.com/Beastwick18/nyaa/wiki/General-Configuration)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
-- [Enable/Disable Columns](https://github.com/Beastwick18/nyaa/wiki/Enable-Disable-Columns)
+- [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Notifications)
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes)
+
+# Sources
+- [Nyaa](https://github.com/Beastwick18/nyaa/wiki/Nyaa)
+- [Torrent Galaxy](https://github.com/Beastwick18/nyaa/wiki/Torrent-Galaxy)
+- [Sukebei](https://github.com/Beastwick18/nyaa/wiki/Sukebei)
 
 # Download Clients
 - [qBittorrent](https://github.com/Beastwick18/nyaa/wiki/qBittorrent)
