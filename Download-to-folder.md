@@ -1,4 +1,3 @@
-# Configuration
 This "client" only downloads the torrent file to a specified directory.
 
 ## Default config
@@ -6,7 +5,7 @@ If you've selected "download" as your default download client, you will find thi
 ```toml
 # Your config in ~/.config/nyaa/config.toml or %appdata%\nyaa\config\config.toml
 # ...
-default_client = "download"
+download_client = "download"
 # ...
 
 [client.download]
