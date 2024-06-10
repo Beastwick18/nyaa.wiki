@@ -8,7 +8,7 @@
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes)
 
 # Sources
-- [Nyaa]()
+- [Nyaa](https://github.com/Beastwick18/nyaa/wiki/Nyaa)
 - [Torrent Galaxy]()
 - [Sukebei]()
 
