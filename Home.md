@@ -4,8 +4,13 @@
 # Configuration
 - [Category Values](https://github.com/Beastwick18/nyaa/wiki/Category-Values)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
-- [Enable/Disable Columns](https://github.com/Beastwick18/nyaa/wiki/Enable-Disable-Columns)
+- [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes)
+
+# Sources
+- [Nyaa]()
+- [Torrent Galaxy]()
+- [Sukebei]()
 
 # Download Clients
 - [qBittorrent](https://github.com/Beastwick18/nyaa/wiki/qBittorrent)
