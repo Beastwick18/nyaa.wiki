@@ -36,7 +36,7 @@ base_url = "nyaa.si"
 #...
 ```
 
-See [Nyaa](), [Torrent Galaxy](), or [Sukebei]() for more information.
+See [Nyaa](https://github.com/Beastwick18/nyaa/wiki/Nyaa), [Torrent Galaxy](https://github.com/Beastwick18/nyaa/wiki/Torrent-Galaxy), or [Sukebei](https://github.com/Beastwick18/nyaa/wiki/Sukebei) for more information.
 
 ## Download Clients
 There are 6 built-in download clients: `qBittorrent`, `Transmission`, `rqbit`, `DefaultApp`, `DownloadTorrentFile`, and `RunCommand`. Each has a separate configuration table which follows below the general config like:
@@ -48,4 +48,4 @@ base_url = "http://localhost:8080/"
 #...
 ```
 
-See [qBittorrent](./clients/qBittorrent.md), [Transmission](./clients/transmission.md), [rqbit](./clients/rqbit.md), [DefaultApp](./clients/default-app.md), [DownloadTorrentFile](./clients/download_torrent_file.md), or [RunCommand](./clients/run_command.md) for more information.
+See [qBittorrent](https://github.com/Beastwick18/nyaa/wiki/qBittorrent), [Transmission](https://github.com/Beastwick18/nyaa/wiki/Transmission), [rqbit](https://github.com/Beastwick18/nyaa/wiki/rqbit), [Download to folder](https://github.com/Beastwick18/nyaa/wiki/Download-to-folder), [Open with default app](https://github.com/Beastwick18/nyaa/wiki/Open-with-default-app), or [Run command](https://github.com/Beastwick18/nyaa/wiki/Run-command) for more information.
