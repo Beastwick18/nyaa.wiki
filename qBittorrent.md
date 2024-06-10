@@ -18,10 +18,10 @@ default_client = "qBittorrent"
 
 [client.qBittorrent]
 base_url = "http://localhost:8080" # required
-username = "admin"        # required
-password = "adminadmin"   # required
-use_magnet = true         # optional, will be true by default
-savepath = "~/Downloads/" # all optional with no default here and below...
+username = "admin"                 # required
+password = "adminadmin"            # required
+use_magnet = true          # optional, will be true by default
+savepath = "~/Downloads/"  # all optional with no default here and below...
 category = "Category Name"
 tags = [ # must not contain commas in any of the tags
   "Tag one",
