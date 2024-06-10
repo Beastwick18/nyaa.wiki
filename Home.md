@@ -9,7 +9,7 @@
 
 # Sources
 - [Nyaa](https://github.com/Beastwick18/nyaa/wiki/Nyaa)
-- [Torrent Galaxy]()
+- [Torrent Galaxy](https://github.com/Beastwick18/nyaa/wiki/Torrent-Galaxy)
 - [Sukebei](https://github.com/Beastwick18/nyaa/wiki/Sukebei)
 
 # Download Clients
