@@ -1,4 +1,3 @@
-# Configuration
 qBittorrent can connect to nyaa via its [WebUI-API](https://github.com/qbittorrent/qBittorrent/wiki/WebUI-API-(qBittorrent-4.1)).
 Currently, only the ability to add torrents is implemented. This is also only intended to work on qBittorrent version >=4.1.
 
@@ -17,7 +16,7 @@ If you've selected qBittorrent as your default download client, you will find th
 default_client = "qBittorrent"
 # ...
 
-[qBittorrent]
+[client.qBittorrent]
 base_url = "http://localhost:8080" # required
 username = "admin"        # required
 password = "adminadmin"   # required
@@ -41,4 +40,3 @@ prioritize_first_last_pieces = true
 ```
 
 For more information on what each of the values represent, check qBittorrents [WebUI-API documentation](https://github.com/qbittorrent/qBittorrent/wiki/WebUI-API-(qBittorrent-4.1)). For most users, you will only need the three required parts at the top to get downloads working.
-
