@@ -2,7 +2,7 @@
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Configuration
-- [Category Values](https://github.com/Beastwick18/nyaa/wiki/Category-Values)
+- [General Configuration](https://github.com/Beastwick18/nyaa/wiki/General-Configuration)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
 - [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes)
