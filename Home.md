@@ -4,7 +4,7 @@
 # Configuration
 - [General Configuration](https://github.com/Beastwick18/nyaa/wiki/General-Configuration)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
-- [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
+- [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Notifications)
 - [User-defined Themes](https://github.com/Beastwick18/nyaa/wiki/User%E2%80%90defined-Themes)
 
 # Sources
