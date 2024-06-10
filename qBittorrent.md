@@ -13,7 +13,7 @@ If you've selected qBittorrent as your default download client, you will find th
 ```toml
 # Your config in ~/.config/nyaa/config.toml or %appdata%\nyaa\config\config.toml
 # ...
-default_client = "qBittorrent"
+download_client = "qBittorrent"
 # ...
 
 [client.qBittorrent]
