@@ -5,30 +5,34 @@ This mode is entered when the results table is focused.
 | Key | Map |
 | --- | --- |
 | Enter | Confirm |
-| Esc | Dismiss notification |
+| Esc | Dismiss notification/errors |
 | q | Exit App |
-| g | Top |
-| G | Bottom |
-| j, ↓ | Down |
+| g/G | Goto Top/Bottom |,
 | k, ↑ | Up |
+| j, ↓ | Down |
+| K, J | Up/Down 4 items |,
 | n, l, → | Next Page |
 | p, h, ← | Prev Page |
 | N, L | Last Page |
 | P, H | First Page |
 | r | Reload |
 | o | Open in browser |
-| yt, ym, yp | Copy torrent/magnet/post link |
+| yt, ym, yp, yi | Copy torrent link/magnet link/post link/imdb id |
+| Space | Toggle item for batch download |
+| Ctrl-Space | Multi-line select torrents |
+| Tab/Shift-Tab | Switch to Batches|
 | /, i | Search |
 | c | Categories |
 | f | Filters |
 | s | Sort |
 | S | Sort reversed |
 | t | Themes |
+| u | Filter by User |
 | d | Select download client |
 | Ctrl-p | Goto page |
 | Ctrl-s | Select source |
 
-## Search/Page/Input
+## Search/Page/User/Input
 This mode is entered when any input field is focused
 | Key | Map |
 | --- | --- |
@@ -45,6 +49,20 @@ This mode is entered when any input field is focused
 | Ctrl/Alt-Backspace | Delete word backwards |
 | Del | Delete letter forwards |
 | Backspace | Delete letter backwards |
+
+## Batch
+| Key | Map |
+| --- | --- |
+| Enter | Download single torrent |
+| Ctrl-A | Download all torrents |
+| Ctrl-X | Clear batch |
+| Esc/Tab/Shift-Tab | Back to results |
+| q | Exit app |
+| g/G | Goto Top/Bottom |
+| k, ↑ | Up |
+| j, ↓ | Down |
+| K, J | Up/Down 4 items |
+| Space | Toggle item for batch download |
 
 ## Category
 This mode is entered when the category popup is focused.
@@ -113,14 +131,20 @@ This mode is entered when the sort popup is focused
 | g | Top |
 | G | Bottom |
 
-## Error
-This mode is entered when the error popup is focused
+## Themes
 | Key | Map |
 | --- | --- |
-| Any key | Close |
+| Enter | Confirm |
+| Esc, t, q | Close |
+| j, ↓ | Down |
+| k, ↑ | Up |
+| g | Top |
+| G | Bottom |
 
 ## Help
-There are no keybinds for this mode.
+| Key | Map |
+| --- | --- |
+| Esc | Close |
 
 ## Loading
 There are no keybinds for this mode.
