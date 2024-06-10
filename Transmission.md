@@ -14,7 +14,7 @@ If you've selected Transmission as your default download client, you will find t
 ```toml
 # Your config in ~/.config/nyaa/config.toml or %appdata%\nyaa\config\config.toml
 # ...
-download_client = "transmission"
+download_client = "Transmission"
 # ...
 
 [client.transmission]
