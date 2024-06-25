@@ -4,6 +4,7 @@
 - [Keybinds](https://github.com/Beastwick18/nyaa/wiki/Keybinds)
 
 # Configuration
+- [Command-line Options](https://github.com/Beastwick18/nyaa/wiki/Command%E2%80%90line-options)
 - [General Configuration](https://github.com/Beastwick18/nyaa/wiki/General-Configuration)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
 - [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Notifications)
