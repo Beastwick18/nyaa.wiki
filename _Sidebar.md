@@ -5,6 +5,7 @@
 
 # Configuration
 - [Command-line Options](https://github.com/Beastwick18/nyaa/wiki/Command%E2%80%90line-options)
+- [Home-manager](https://github.com/Beastwick18/nyaa/wiki/Home%E2%80%90manager)
 - [General Configuration](https://github.com/Beastwick18/nyaa/wiki/General-Configuration)
 - [Clipboard Configuration](https://github.com/Beastwick18/nyaa/wiki/Clipboard-Configuration)
 - [Notification Configuration](https://github.com/Beastwick18/nyaa/wiki/Notifications)
