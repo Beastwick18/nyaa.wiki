@@ -20,6 +20,8 @@ solid_bg = "White"
 solid_fg = "Black"
 success = "Green"
 error = "#ff0000"
+info = "Green"
+warning = "Yellow"
 ```
 
 The use of each value is defined as:
@@ -35,7 +37,9 @@ The use of each value is defined as:
 | `solid_bg`             | The background color of a selected item. This color is used for the selected category group |
 | `solid_fg`             | The foreground color of a selected item. This color is used for the selected category group |
 | `success`              | The color of "trusted" torrents. On nyaa, they are usually green.                           |
-| `error`                | The color of "remake" torrents. On nyaa, they are usually red.                              |
+| `error`                | The color of error messages. Also used for coloring some torrent titles, like "remakes"     |
+| `info`                 | The color of info notifications.                                                            |
+| `warning`              | The color of warning notifications.                                                         |
 
 ## Colors
 - Colors can be of three types:
